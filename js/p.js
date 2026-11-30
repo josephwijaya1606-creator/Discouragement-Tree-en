@@ -28,7 +28,7 @@ addLayer("p", {
     resource: "Reset Points",
     type: "normal",
     requires() { return new ExpantaNum(1) },
-    exponent: 0.25,
+    exponent: 125.80,
     baseAmount() { return player.points },
     baseResource: "Points",
     gainMult() {
